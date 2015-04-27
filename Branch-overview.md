@@ -11,3 +11,4 @@ Merged by similar pull request (brickolage needs to be updated):
 
 Open pull requests:
 * depth buffer extension
+* fix logarithmic depth
